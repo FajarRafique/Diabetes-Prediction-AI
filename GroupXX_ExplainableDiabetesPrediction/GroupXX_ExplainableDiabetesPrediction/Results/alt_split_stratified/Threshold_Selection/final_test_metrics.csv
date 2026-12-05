@@ -1,0 +1,6 @@
+metric,value_percent
+accuracy,78.98
+precision,39.17
+recall,63.0
+f1,48.31
+roc_auc,82.17

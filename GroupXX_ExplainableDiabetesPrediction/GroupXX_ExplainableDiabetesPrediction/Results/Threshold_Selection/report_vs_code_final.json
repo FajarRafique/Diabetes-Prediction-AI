@@ -1,0 +1,47 @@
+{
+  "split_mode": "group",
+  "threshold": {
+    "this_code": 0.45,
+    "report": 0.45
+  },
+  "validation_f1_percent": {
+    "this_code": 48.29,
+    "report": 48.39
+  },
+  "test_percent": {
+    "accuracy": {
+      "this_code": 78.72,
+      "report": 78.5
+    },
+    "precision": {
+      "this_code": 38.9,
+      "report": 38.5
+    },
+    "recall": {
+      "this_code": 63.96,
+      "report": 63.52
+    },
+    "f1": {
+      "this_code": 48.38,
+      "report": 47.94
+    },
+    "roc_auc": {
+      "this_code": 82.15,
+      "report": 81.75
+    }
+  },
+  "confusion": {
+    "this_code": {
+      "tn": 46441,
+      "fp": 10576,
+      "fn": 3795,
+      "tp": 6734
+    },
+    "report": {
+      "tn": 46333,
+      "fp": 10684,
+      "fn": 3841,
+      "tp": 6688
+    }
+  }
+}

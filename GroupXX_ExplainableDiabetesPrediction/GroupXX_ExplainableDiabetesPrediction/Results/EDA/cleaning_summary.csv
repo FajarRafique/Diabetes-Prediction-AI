@@ -1,0 +1,8 @@
+item,value
+original records,253680
+prediabetes records removed,4631
+records after removing prediabetes,249049
+exact duplicate rows removed,23897
+records after removing duplicates,225152
+missing values (original data),0
+feature patterns with conflicting labels,1536

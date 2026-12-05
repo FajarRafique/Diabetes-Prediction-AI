@@ -1,0 +1,155 @@
+{
+  "threshold": 0.45,
+  "validation_f1": 0.4828865023564861,
+  "split_mode": "group",
+  "feature_order": [
+    "HighBP",
+    "HighChol",
+    "CholCheck",
+    "BMI",
+    "Smoker",
+    "Stroke",
+    "HeartDiseaseorAttack",
+    "PhysActivity",
+    "Fruits",
+    "Veggies",
+    "HvyAlcoholConsump",
+    "AnyHealthcare",
+    "NoDocbcCost",
+    "GenHlth",
+    "MentHlth",
+    "PhysHlth",
+    "DiffWalk",
+    "Sex",
+    "Age",
+    "Education",
+    "Income"
+  ],
+  "feature_defaults": {
+    "HighBP": 0.0,
+    "HighChol": 0.0,
+    "CholCheck": 1.0,
+    "BMI": 27.0,
+    "Smoker": 0.0,
+    "Stroke": 0.0,
+    "HeartDiseaseorAttack": 0.0,
+    "PhysActivity": 1.0,
+    "Fruits": 1.0,
+    "Veggies": 1.0,
+    "HvyAlcoholConsump": 0.0,
+    "AnyHealthcare": 1.0,
+    "NoDocbcCost": 0.0,
+    "GenHlth": 3.0,
+    "MentHlth": 0.0,
+    "PhysHlth": 0.0,
+    "DiffWalk": 0.0,
+    "Sex": 0.0,
+    "Age": 8.0,
+    "Education": 5.0,
+    "Income": 6.0
+  },
+  "feature_ranges": {
+    "HighBP": [
+      0,
+      1
+    ],
+    "HighChol": [
+      0,
+      1
+    ],
+    "CholCheck": [
+      0,
+      1
+    ],
+    "BMI": [
+      12,
+      98
+    ],
+    "Smoker": [
+      0,
+      1
+    ],
+    "Stroke": [
+      0,
+      1
+    ],
+    "HeartDiseaseorAttack": [
+      0,
+      1
+    ],
+    "PhysActivity": [
+      0,
+      1
+    ],
+    "Fruits": [
+      0,
+      1
+    ],
+    "Veggies": [
+      0,
+      1
+    ],
+    "HvyAlcoholConsump": [
+      0,
+      1
+    ],
+    "AnyHealthcare": [
+      0,
+      1
+    ],
+    "NoDocbcCost": [
+      0,
+      1
+    ],
+    "GenHlth": [
+      1,
+      5
+    ],
+    "MentHlth": [
+      0,
+      30
+    ],
+    "PhysHlth": [
+      0,
+      30
+    ],
+    "DiffWalk": [
+      0,
+      1
+    ],
+    "Sex": [
+      0,
+      1
+    ],
+    "Age": [
+      1,
+      13
+    ],
+    "Education": [
+      1,
+      6
+    ],
+    "Income": [
+      1,
+      8
+    ]
+  },
+  "test_metrics": {
+    "accuracy": 0.7872412874189442,
+    "precision": 0.38902368573079144,
+    "recall": 0.6395669104378383,
+    "f1": 0.48378174503394517,
+    "roc_auc": 0.8215129041107093
+  },
+  "test_confusion": {
+    "tn": 46441,
+    "fp": 10576,
+    "fn": 3795,
+    "tp": 6734
+  },
+  "versions": {
+    "python": "3.14.6",
+    "xgboost": "3.4.1",
+    "scikit-learn": "1.9.1"
+  }
+}

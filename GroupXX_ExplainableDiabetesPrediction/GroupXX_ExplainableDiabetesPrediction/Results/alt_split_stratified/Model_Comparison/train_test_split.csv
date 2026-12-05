@@ -1,0 +1,3 @@
+partition,records,no_diabetes,diabetes
+Training,157606,133038,24568
+Testing,67546,57017,10529

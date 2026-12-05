@@ -1,0 +1,12 @@
+{
+  "before": {
+    "no_diabetes": 133038,
+    "diabetes": 24568,
+    "total": 157606
+  },
+  "after": {
+    "no_diabetes": 133038,
+    "diabetes": 66519,
+    "total": 199557
+  }
+}

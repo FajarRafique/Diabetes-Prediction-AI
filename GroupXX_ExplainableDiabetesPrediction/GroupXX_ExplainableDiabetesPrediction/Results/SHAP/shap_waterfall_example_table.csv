@@ -1,0 +1,22 @@
+feature,value,shap_log_odds,effect
+GenHlth,4.0,0.4766,raises risk output
+HighBP,1.0,0.43,raises risk output
+HighChol,1.0,0.2237,raises risk output
+MentHlth,30.0,-0.2135,lowers risk output
+Income,2.0,0.159,raises risk output
+Sex,1.0,0.1371,raises risk output
+Age,13.0,0.0614,raises risk output
+HeartDiseaseorAttack,0.0,-0.0415,lowers risk output
+PhysHlth,30.0,-0.0392,lowers risk output
+DiffWalk,0.0,-0.0359,lowers risk output
+HvyAlcoholConsump,0.0,0.0312,raises risk output
+Education,5.0,-0.0252,lowers risk output
+CholCheck,1.0,0.0156,raises risk output
+Fruits,0.0,0.0128,raises risk output
+Stroke,0.0,-0.0113,lowers risk output
+Veggies,1.0,-0.0073,lowers risk output
+Smoker,1.0,-0.0063,lowers risk output
+NoDocbcCost,0.0,-0.004,lowers risk output
+PhysActivity,1.0,-0.0034,lowers risk output
+AnyHealthcare,1.0,0.0032,raises risk output
+BMI,30.0,0.0007,raises risk output

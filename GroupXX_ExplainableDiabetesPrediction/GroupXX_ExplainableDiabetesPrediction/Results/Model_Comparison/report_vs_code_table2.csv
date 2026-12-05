@@ -1,0 +1,31 @@
+Model,Metric,Report,This code,Difference
+Logistic Regression,Accuracy,84.91,85.0,0.09
+Logistic Regression,Precision,55.08,56.15,1.07
+Logistic Regression,Recall,17.42,17.17,-0.25
+Logistic Regression,F1-score,26.47,26.3,-0.17
+Logistic Regression,ROC-AUC,80.89,81.35,0.46
+Logistic Regression + ROS,Accuracy,80.69,80.87,0.18
+Logistic Regression + ROS,Precision,40.82,41.29,0.47
+Logistic Regression + ROS,Recall,53.11,53.87,0.76
+Logistic Regression + ROS,F1-score,46.16,46.75,0.59
+Logistic Regression + ROS,ROC-AUC,80.93,81.39,0.46
+Random Forest,Accuracy,84.75,84.79,0.04
+Random Forest,Precision,52.96,53.19,0.23
+Random Forest,Recall,19.09,20.28,1.19
+Random Forest,F1-score,28.06,29.36,1.3
+Random Forest,ROC-AUC,79.11,79.61,0.5
+Random Forest + ROS,Accuracy,83.72,83.78,0.06
+Random Forest + ROS,Precision,46.51,46.92,0.41
+Random Forest + ROS,Recall,29.39,30.8,1.41
+Random Forest + ROS,F1-score,36.01,37.19,1.18
+Random Forest + ROS,ROC-AUC,79.05,79.52,0.47
+XGBoost,Accuracy,85.25,85.23,-0.02
+XGBoost,Precision,58.24,58.23,-0.01
+XGBoost,Recall,19.1,18.62,-0.48
+XGBoost,F1-score,28.77,28.21,-0.56
+XGBoost,ROC-AUC,81.84,82.28,0.44
+XGBoost + ROS,Accuracy,80.71,80.85,0.14
+XGBoost + ROS,Precision,41.34,41.68,0.34
+XGBoost + ROS,Recall,56.6,57.25,0.65
+XGBoost + ROS,F1-score,47.78,48.24,0.46
+XGBoost + ROS,ROC-AUC,81.8,82.19,0.39
